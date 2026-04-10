@@ -1,0 +1,29 @@
+# Maven / Java
+target/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.db
+*.h2.db
+*.keystore
+*.jks
+*.pem
+*.crt
+*.key
+*.pid
+
+# Eclipse / IntelliJ
+*.classpath
+*.project
+*.settings/
+
+# OS
+.DS_Store
+Thumbs.db
